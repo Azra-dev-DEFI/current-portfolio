@@ -45,7 +45,7 @@ export default function Skills() {
   const [ref, inView] = useInView({ threshold: 0.2, triggerOnce: true });
 
   return (
-    <section id="skills" className="relative py-24 overflow-hidden">
+    <section id="skill" className="relative py-24 overflow-hidden">
       {/* Purple neon gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-purple-900/30 via-slate-900 to-fuchsia-900/30 blur-3xl opacity-70"></div>
 

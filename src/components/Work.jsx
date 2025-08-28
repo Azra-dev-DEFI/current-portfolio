@@ -4,8 +4,8 @@ import { useInView } from "react-intersection-observer";
 import { FiGithub, FiExternalLink } from "react-icons/fi";
 
 // ✅ Import images properly
-import Img1 from "../assets/img1.png";
-import Img2 from "../assets/img2.png";
+import Img1 from "../assets/EXHANGE.png";
+import Img2 from "../assets/nexostaking.png";
 import Img3 from "../assets/img3.png";
 
 const projects = [

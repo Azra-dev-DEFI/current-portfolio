@@ -53,7 +53,7 @@ export default function Contact() {
             rel="noopener noreferrer"
             className="flex items-center gap-2 bg-slate-800/70 px-5 py-3 rounded-xl border border-slate-700 hover:border-purple-400 hover:text-purple-400 transition-all"
           >
-            <FaXTwitter /> X
+            <FaXTwitter /> 
           </a>
         </div>
       </div>
