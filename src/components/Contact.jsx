@@ -20,7 +20,7 @@ export default function Contact() {
 
         <p className="text-gray-300 mb-10 max-w-xl mx-auto">
           I’m always open to discussing new projects, opportunities, or
-          collaborations. Feel free to reach me via the links below 👇
+          collaborations. Feel free to reach me via the links below 
         </p>
 
         {/* Quick Contact Links */}
