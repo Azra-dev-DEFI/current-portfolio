@@ -3,12 +3,17 @@ import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { FiGithub, FiExternalLink } from "react-icons/fi";
 
+// ✅ Import images properly
+import Img1 from "../assets/img1.png";
+import Img2 from "../assets/img2.png";
+import Img3 from "../assets/img3.png";
+
 const projects = [
   {
     title: "Decentralized Exchange",
     description:
       "Developed a decentralized exchange app that facilitates trading and swapping between tokens.",
-    image: "src/assets/img1.png",
+    image: Img1,
     github:
       "https://github.com/Azra-dev-DEFI/Decentralized-Exchange-Hardhat-Solidity-Project",
     demo: "https://dex-challenge-beta.vercel.app/",
@@ -17,7 +22,7 @@ const projects = [
     title: "Decentralized Staking App",
     description:
       "A staking dApp empowering communities with trustless group funding and smart contract automation.",
-    image: "src/assets/img1.png",
+    image: Img2,
     github: "https://github.com/Azra-dev-DEFI/decentralized-staking",
     demo: "https://nexostakingapp.vercel.app",
   },
@@ -25,7 +30,7 @@ const projects = [
     title: "Blockchain Voting dApp",
     description:
       "A decentralized voting platform demonstrating secure smart contract integration.",
-    image: "src/assets/img3.png",
+    image: Img3,
     github: "https://github.com/your-username/voting-dapp",
     demo: "https://voting-dapp-demo.vercel.app",
   },
